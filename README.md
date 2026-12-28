@@ -1,17 +1,5 @@
 <img src="assets/Banner.svg" width="100%" alt="Nitish G, QA/SDET, Technical Support, Data & MIS"/>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&height=45&lines=Breaking+things+on+purpose%2C+so+users+don't+have+to.;Test+cases+%C2%B7+API+validation+%C2%B7+defect+triage;Requirements+%E2%86%92+Test+Plan+%E2%86%92+Execution+%E2%86%92+Report;status%3A+QA-passed+%E2%9C%93)](https://github.com/NitishG1485)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=NitishG1485&style=for-the-badge&color=22d3ee&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/NitishG1485?style=for-the-badge&color=0ea5b7&labelColor=0B1220&label=FOLLOWERS)
-![Visitors](https://hits.sh/github.com/NitishG1485.svg?style=for-the-badge&label=VISITORS&color=22D3EE&labelColor=0B1220)
-
-</div>
-
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
 <a href="https://nitishgportfolio.tiiny.site/">
@@ -20,7 +8,7 @@
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## ✦ About Me
+<img src="assets/Head-About.svg" width="100%" alt="About Me"/>
 
 <table>
 <tr>
@@ -28,7 +16,7 @@
 
 I'm a postgraduate CS student (Integrated M.Sc. Software Systems, graduating 2027) building toward **QA/SDET**, **Technical Support Engineering**, and **Data/MIS** roles.
 
-I like software that's been *proven* to work, not just assumed to. That means writing deliberate test cases, poking at APIs until they break, tracing a defect back to root cause, and writing a bug report a developer can act on without asking a follow-up question.
+I like software that's been *proven* to work, not just assumed to — writing deliberate test cases, poking at APIs until they break, tracing a defect back to root cause, and logging a bug clearly enough that nobody has to ask "how do I reproduce this?"
 
 ```yaml
 nitish:
@@ -59,7 +47,7 @@ nitish:
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## ◐ How I Test
+<img src="assets/Head-Test.svg" width="100%" alt="How I Test"/>
 
 <table>
 <tr>
@@ -67,12 +55,12 @@ nitish:
 
 **Principles**
 
-| Principle | What it means |
+| | |
 |:--|:--|
-| 🎯 **Break it first** | If I find the edge case, QA found it before production did |
-| 📝 **Evidence over assumption** | Every bug report has repro steps, logs, expected vs. actual |
-| 🔗 **Traceability** | Every test case maps to a requirement — nothing ships untested |
-| 💬 **Clear handoff** | A developer should act on my report in one read |
+| **Break it first** | If I find the edge case, QA found it before production did |
+| **Evidence over assumption** | Every bug report has repro steps, expected vs. actual |
+| **Traceability** | Every test case maps to a requirement |
+| **Clear handoff** | A developer acts on my report in one read |
 
 </td>
 <td width="50%" valign="top">
@@ -94,100 +82,63 @@ nitish:
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## 🧭 Experience Timeline
+<img src="assets/Head-Experience.svg" width="100%" alt="Experience"/>
 
 ```
-2026 ── Software Engineer Intern · Hashinklude Technologies
-        └─ Manual/API testing, defect tracking in Jira, Agile/Scrum delivery
-2026 ── Zero Origin 2026 Hackathon · Team Vertex
-        └─ CarePath — Golden Hour stroke/trauma hospital routing platform
-2025 ── SRCAS Hackathon 3.0 · with Microsoft & Igenius AI
-        └─ Explored CityPulse AI, AquaGuard, FoodBridge AI, Thali Token
-2024 ── Began Integrated M.Sc. Software Systems · SKASC Coimbatore
+2026   Software Engineer Intern · Hashinklude Technologies
+       Manual/API testing, defect tracking in Jira, Agile/Scrum delivery
+
+2026   Zero Origin 2026 Hackathon · Team Vertex
+       CarePath — Golden Hour stroke/trauma hospital routing platform
+
+2025   SRCAS Hackathon 3.0 · with Microsoft & Igenius AI
+       Explored CityPulse AI, AquaGuard, FoodBridge AI, Thali Token
+
+2024   Began Integrated M.Sc. Software Systems · SKASC Coimbatore
 ```
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## 🗂️ Case Studies
+<img src="assets/Head-Cases.svg" width="100%" alt="Case Studies"/>
 
-<table>
-<tr><th>Project</th><th>What it is</th><th>Stack</th></tr>
-<tr>
-<td><b><a href="https://github.com/NitishG1485">FoodShare Connect</a></b></td>
-<td>Django-based platform connecting surplus food with people who need it</td>
-<td><img src="https://img.shields.io/badge/Python-22D3EE?style=flat-square&logo=python&logoColor=0B1220"/> <img src="https://img.shields.io/badge/Django-0EA5B7?style=flat-square&logo=django&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-1F3A42?style=flat-square&logo=mysql&logoColor=white"/></td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/NitishG1485">Path Pilot</a></b></td>
-<td>AI/ML-assisted career guidance tool</td>
-<td><img src="https://img.shields.io/badge/Python-22D3EE?style=flat-square&logo=python&logoColor=0B1220"/> <img src="https://img.shields.io/badge/Flask-0EA5B7?style=flat-square&logo=flask&logoColor=white"/></td>
-</tr>
-<tr>
-<td><b>CarePath</b> <sub>(Zero Origin 2026, Team Vertex)</sub></td>
-<td>"Golden Hour" stroke/trauma hospital routing platform</td>
-<td><img src="https://img.shields.io/badge/Python-22D3EE?style=flat-square&logo=python&logoColor=0B1220"/></td>
-</tr>
-</table>
+| Project | What it is | Stack |
+|---|---|---|
+| **[FoodShare Connect](https://github.com/NitishG1485)** | Django platform matching surplus food with people who need it | Python · Django · MySQL |
+| **[Path Pilot](https://github.com/NitishG1485)** | AI/ML-assisted career guidance tool | Python · Flask |
+| **CarePath** <sub>(Zero Origin 2026, Team Vertex)</sub> | Hospital routing for stroke/trauma "golden hour" cases | Python |
 
-### 🏆 Hackathons
-- **SRCAS Hackathon 3.0** (with Microsoft & Igenius AI) — explored CityPulse AI, AquaGuard, FoodBridge AI, Thali Token across SDGs 02/03/06/11, with CityPulse AI as the strongest concept
-- **Zero Origin 2026** — Round 2 "Build & Prove," Team Vertex (with Arunthathi B and Mohamed Riyas B)
+**Hackathons:** SRCAS Hackathon 3.0 (with Microsoft & Igenius AI) — CityPulse AI, AquaGuard, FoodBridge AI, Thali Token · Zero Origin 2026 — Round 2 "Build & Prove," Team Vertex (with Arunthathi B and Mohamed Riyas B)
 
-### 📜 Certifications
-![Deloitte](https://img.shields.io/badge/Deloitte-Data%20Analytics%20(Forage)-0EA5B7?style=for-the-badge&labelColor=0B1220)
-![TATA](https://img.shields.io/badge/TATA-GenAI%20Powered%20Analytics%20(Forage)-22D3EE?style=for-the-badge&labelColor=0B1220)
+**Certifications:** Deloitte — Data Analytics (Forage) · TATA — GenAI-Powered Analytics (Forage)
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## 🧰 Toolkit
+<img src="assets/Head-Toolkit.svg" width="100%" alt="Toolkit"/>
 
-<div align="center">
-
-![](https://skillicons.dev/icons?i=python,java,django,flask,mysql,postman,git,github&theme=dark)
-
-<br/><br/>
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile%2FScrum-22D3EE?style=for-the-badge&logoColor=white&labelColor=0B1220)
-
-</div>
+<img src="assets/SkillsGrid.svg" width="100%" alt="Python, Java, Django, Flask, MySQL, Postman, Jira, Agile/Scrum, Git, GitHub"/>
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## 🧭 My Process
+<img src="assets/Head-Numbers.svg" width="100%" alt="Numbers"/>
 
 <img src="assets/Heartbeat.svg" width="100%" alt="Requirements, test design, execution, defect triage, release"/>
 
-<img src="assets/Divider.svg" width="100%" alt=""/>
-
-## 📊 Numbers
+<br/>
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NitishG1485&show_icons=true&hide_border=false&border_color=1F3A42&bg_color=0B1220&title_color=22D3EE&icon_color=0EA5B7&text_color=E6FBFF&border_radius=24&count_private=true&include_all_commits=true&custom_title=Nitish%27s%20GitHub%20Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitishG1485&layout=compact&hide_border=false&border_color=1F3A42&bg_color=0B1220&title_color=22D3EE&text_color=E6FBFF&border_radius=24&custom_title=Top%20Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=NitishG1485&background=0B1220&ring=22D3EE&fire=0EA5B7&currStreakLabel=7DD3E8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9FB7C2&dates=7DD3E8&stroke=1F3A42&border=1F3A42"/>
-
-<br/><br/>
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=NitishG1485&theme=algolia&no-frame=true&margin-w=12&margin-h=12&column=7)
-
+<img src="https://github-readme-stats.vercel.app/api?username=NitishG1485&show_icons=true&hide_border=true&bg_color=05070C&title_color=5EEAD4&icon_color=22D3EE&text_color=B9F3E8&border_radius=10" height="165"/>
+<img src="https://streak-stats.demolab.com?user=NitishG1485&background=05070C&ring=22D3EE&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=8AA3AB&dates=6FA8B0&border=0B1220&hide_border=true&border_radius=10" height="165"/>
 </div>
 
 <img src="assets/Divider.svg" width="100%" alt=""/>
 
-## 📫 Let's Connect
+<img src="assets/Head-Connect.svg" width="100%" alt="Let's Connect"/>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=safari&logoColor=0B1220&labelColor=0B1220)](https://nitishgportfolio.tiiny.site/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0EA5B7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1220)](https://www.linkedin.com/in/nitish-g-89829324a/)
-[![GitHub](https://img.shields.io/badge/GITHUB-1F3A42?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/NitishG1485)
+[Portfolio](https://nitishgportfolio.tiiny.site/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nitish-g-89829324a/) &nbsp;·&nbsp; [GitHub](https://github.com/NitishG1485)
+
+<br/>
+<sub>Always up for a QA/testing, support, or data conversation.</sub>
 
 </div>
-
-<img src="assets/Divider.svg" width="100%" alt=""/>
-
-<div align="center"><sub>⚡ Thanks for stopping by — I'm always up for a QA/testing, support, or data conversation.</sub></div>
